@@ -1,0 +1,5 @@
+@echo off
+set BOT_TOKEN=8842375642:AAHIpRT_h3GPh1RsgWYd-s82UTBC9CcGz0k
+set ADMIN_CHAT_ID=8274189485
+py bot.py
+pause
